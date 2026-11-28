@@ -18,7 +18,7 @@
 - Informatics Student at Jenderal Soedirman University
 - Focus: Fullstack Web Development, Mobile Development, Social Media Management, Graphic Design and Customer Relationship Management
 - Building real-world applications
-- Exploring AI, Machine Learning, Deep Learning, IoT, UI/UX, and System Design
+- Exploring AI, Machine Learning, Deep Learning, IoT, UI/UX, System Design, Social Media Management
 - Strong interest in technical documentation and UI/UX design
 
 ---
